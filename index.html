@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>XAUUSD Price Alarm Machine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Private tool · Separate project</p>
+        <h1>XAUUSD Price Alarm Machine</h1>
+        <p class="subline">Server-side alerts · Smart Money Machine levels · Netlify runs at :03/:08/:13 M5 rhythm</p>
+      </div>
+      <div class="headerRight">
+        <div id="clock" class="pill">Loading time...</div>
+        <button id="soundBtn" class="btn primary" type="button">Arm sound</button>
+      </div>
+    </header>
+
+    <div id="error" class="error hidden"></div>
+    <main id="app">
+      <section class="card loadingCard"><h2>Loading alarm machine...</h2><p>Reading server settings, scanner levels and active alarm events. Netlify keeps checking even when this laptop is closed.</p></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
